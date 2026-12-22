@@ -1,0 +1,6 @@
+department,count,mean,median,std,iqr
+Frozen,67,6.96,6.9,4.37,5.7
+Dairy,54,9.99,9.85,4.46,5.12
+Butchery,68,10.23,10.3,4.21,5.0
+Bakery,56,13.66,13.55,4.49,4.6
+Produce,109,22.79,21.9,4.76,6.8

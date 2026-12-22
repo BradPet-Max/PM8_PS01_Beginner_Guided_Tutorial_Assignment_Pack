@@ -1,0 +1,5 @@
+check,issue,rows
+uniqueness,duplicate record_id,2
+completeness,missing store,2
+validity,negative waste_units,1
+consistency,waste_units over 100,1
